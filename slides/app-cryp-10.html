@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="generator" content="pandoc">
   <meta name="author" content="Killian O’Brien">
-  <meta name="author" content="6G6Z0024 Applied Cryptography 2025/26">
+  <meta name="author" content="6G6Z0024 Applied Cryptography 2026/27">
   <title>Coursework support</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
@@ -18,10 +18,19 @@
     /* Default styles provided by pandoc.
     ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
     */
-    code{white-space: pre-wrap;}
     span.smallcaps{font-variant: small-caps;}
-    div.columns{display: flex; gap: min(4vw, 1.5em);}
-    div.column{flex: auto; overflow-x: auto;}
+    em, em em em, em em em em em {
+      font-style: italic;
+    }
+    em em, em em em em {
+      font-style: normal;
+    }
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
     div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
     /* The extra [class] is a hack that increases specificity enough to
        override a similar rule in reveal.js */
@@ -32,7 +41,27 @@
       margin: 0 0.8em 0.2em -1.6em;
       vertical-align: middle;
     }
-  </style>
+    @media print {
+      html {
+        color-scheme: light only;
+      }
+      html, body, pre, code {
+        background-color: transparent;
+      }
+      body, a, a:visited, blockquote {
+        color: black;
+      }
+      pre, code {
+        padding: 0;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }  </style>
   <link rel="stylesheet" href="../reveal.js2/dist/theme/killian.css" id="theme">
 </head>
 <body>
@@ -43,8 +72,8 @@
 5%" data-background-repeat="no-repeat" data-background-size="18%">
   <h1 class="title">Coursework support</h1>
   <p class="author">Killian O’Brien</p>
-  <p class="author">6G6Z0024 Applied Cryptography 2025/26</p>
-  <p class="date">Lecture Week 10 – Mon 01 December 2025</p>
+  <p class="author">6G6Z0024 Applied Cryptography 2026/27</p>
+  <p class="date">Lecture Week 10 – Wed 9th December 2026</p>
 </section>
 
 <section id="plan" class="slide level2">
@@ -71,10 +100,10 @@ class="math inline">\(\text{GF}(2^8)\)</span>.</li>
   <script src="../reveal.js2/dist/reveal.js"></script>
 
   <!-- reveal.js plugins -->
-  <script src="../reveal.js2/plugin/notes/notes.js"></script>
-  <script src="../reveal.js2/plugin/search/search.js"></script>
-  <script src="../reveal.js2/plugin/zoom/zoom.js"></script>
-  <script src="../reveal.js2/plugin/math/math.js"></script>
+  <script src="../reveal.js2/dist/plugin/notes.js"></script>
+  <script src="../reveal.js2/dist/plugin/search.js"></script>
+  <script src="../reveal.js2/dist/plugin/zoom.js"></script>
+  <script src="../reveal.js2/dist/plugin/math.js"></script>
 
   <script>
 
@@ -232,7 +261,7 @@ class="math inline">\(\text{GF}(2^8)\)</span>.</li>
         margin: 5.0e-2,
 
         math: {
-          mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js',
+          mathjax: 'https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js',
           config: 'TeX-AMS_HTML-full',
           tex2jax: {
             inlineMath: [['\\(','\\)']],

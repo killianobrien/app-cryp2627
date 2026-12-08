@@ -2,8 +2,8 @@
 title: "Coursework support"
 author:
 - Killian O'Brien
-- 6G6Z0024 Applied Cryptography 2025/26
-date: Lecture Week 10 -- Mon 01 December 2025
+- 6G6Z0024 Applied Cryptography 2026/27
+date: Lecture Week 10 -- Wed 9th December 2026
 transition: fade
 theme: killian
 width: 1920
